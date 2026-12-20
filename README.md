@@ -1,11 +1,31 @@
-# Hi, I'm Mario Rinaldi 👋
+<!-- Banner -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff7e5f,100:ffb347&height=220&section=header&text=Mario%20Rinaldi&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Fintech%20%E2%80%A2%20Data%20%E2%80%A2%20Machine%20Learning&descAlignY=58&descSize=18" alt="Mario Rinaldi"/>
+</p>
 
-Computer science student at SMU (Singapore Management University), building at the intersection of **finance and software**: market data and forecasting, payments and personal-finance tools, and the data pipelines behind them.
+<p align="center">
+  <a href="https://github.com/mariorinaldi1907">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF7E5F&center=true&vCenter=true&width=640&lines=Computer+science+student+at+SMU+%F0%9F%87%B8%F0%9F%87%AC;Building+at+the+edge+of+finance+and+software+%F0%9F%92%B9;ETF+forecasting+%E2%80%A2+payments+%E2%80%A2+personal+finance;Python+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B+%E2%80%A2+SQL" alt="Typing intro"/>
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/nmariorinaldi"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:mariorinaldi2310@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=mariorinaldi1907&style=for-the-badge&color=ff7e5f&label=PROFILE+VIEWS" alt="Profile views"/>
+</p>
+
+---
+
+## 👋 About me
+
+I'm a computer science student at **SMU (Singapore Management University)**, building at the intersection of **finance and software**: market data and forecasting, payments and personal-finance tools, and the data pipelines behind them.
 
 - 💹 **Focus:** fintech, quantitative research tooling, data analytics and machine learning
 - 🏦 **Recently:** a cross-border SME payment orchestration prototype for the SMU Digital Banking and Trends course
 - 📈 **Building:** an ETF forecasting and research dashboard that reports its failed experiments as honestly as its wins
 - 🎓 **Background:** BSc Computer Science (AI, data science, databases, full-stack, mobile, C/C++)
+- ⚡ **Fun fact:** I see coding as both **art 🎨** and **science 🔬**
 
 ---
 
@@ -32,17 +52,57 @@ Computer science student at SMU (Singapore Management University), building at t
 
 ## 🛠️ Tech stack
 
-**Languages:** Python · TypeScript · JavaScript · C · C++ · Java · SQL
+**Languages**<br/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript"/>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" alt="C"/>
+<img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C%2B%2B"/>
+<img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java"/>
+<img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
 
-**Data and ML:** pandas · NumPy · scikit-learn · PyTorch · Hugging Face Transformers · Matplotlib · Seaborn · Streamlit · Jupyter
+**Data, AI and finance**<br/>
+<img src="https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="pandas"/>
+<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+<img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="scikit-learn"/>
+<img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" alt="PyTorch"/>
+<img src="https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"/>
+<img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit"/>
+<img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
+<img src="https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white" alt="Tableau"/>
 
-**Web and mobile:** React · React Native / Expo · Node.js · Express · Next.js · Flask · Vite
+**Web and mobile**<br/>
+<img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React"/>
+<img src="https://img.shields.io/badge/React_Native-0B2B3B?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native"/>
+<img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo"/>
+<img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express"/>
+<img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js"/>
+<img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" alt="Flask"/>
+<img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite"/>
 
-**Databases and tools:** MySQL · PostgreSQL · SQLite · Git · Tableau · Excel · Agile / Scrum
+**Databases and tools**<br/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+<img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/Agile_%2F_Scrum-0052CC?style=for-the-badge&logo=jira&logoColor=white" alt="Agile %2F Scrum"/>
 
 ---
 
-## 🌐 Connect
+## 📊 GitHub stats
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nmariorinaldi)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mariorinaldi2310@gmail.com)
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mariorinaldi1907&show_icons=true&count_private=true&include_all_commits=true&rank_icon=github&title_color=ff7e5f&icon_color=ffb347&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=10" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariorinaldi1907&layout=compact&langs_count=8&title_color=ff7e5f&icon_color=ffb347&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=10" alt="Top languages"/>
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=mariorinaldi1907&background=0d1117&border=0d1117&ring=ff7e5f&fire=ffb347&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ff7e5f&sideLabels=ffb347&dates=8b949e&stroke=30363d&border_radius=10" alt="GitHub streak"/>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffb347,100:ff7e5f&height=120&section=footer" alt=""/>
+</p>
