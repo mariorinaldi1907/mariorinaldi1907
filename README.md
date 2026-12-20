@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://github.com/mariorinaldi1907">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF7E5F&center=true&vCenter=true&width=640&lines=Computer+science+student+at+SMU+%F0%9F%87%B8%F0%9F%87%AC;Building+at+the+edge+of+finance+and+software+%F0%9F%92%B9;ETF+forecasting+%E2%80%A2+payments+%E2%80%A2+personal+finance;Python+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B+%E2%80%A2+SQL" alt="Typing intro"/>
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=FF7E5F&center=true&vCenter=true&width=640&lines=Master+of+IT+in+Business+%40+SMU+%F0%9F%87%B8%F0%9F%87%AC;Specialising+in+FinTech+%26+Analytics;Building+at+the+edge+of+finance+and+software+%F0%9F%92%B9;ETF+forecasting+%E2%80%A2+payments+%E2%80%A2+personal+finance;Python+%E2%80%A2+TypeScript+%E2%80%A2+C%2B%2B+%E2%80%A2+SQL" alt="Typing intro"/>
   </a>
 </p>
 
@@ -19,12 +19,12 @@
 
 ## 👋 About me
 
-I'm a computer science student at **SMU (Singapore Management University)**, building at the intersection of **finance and software**: market data and forecasting, payments and personal-finance tools, and the data pipelines behind them.
+I'm a **Master of IT in Business** student at the **SMU School of Computing and Information Systems** (Singapore Management University), specialising in **Financial Technology and Analytics**. I build at the intersection of **finance and software**: market data and forecasting, payments and personal-finance tools, and the data pipelines behind them.
 
 - 💹 **Focus:** fintech, quantitative research tooling, data analytics and machine learning
 - 🏦 **Recently:** a cross-border SME payment orchestration prototype for the SMU Digital Banking and Trends course
 - 📈 **Building:** an ETF forecasting and research dashboard that reports its failed experiments as honestly as its wins
-- 🎓 **Background:** BSc Computer Science (AI, data science, databases, full-stack, mobile, C/C++)
+- 🎓 **Education:** Master of IT in Business (FinTech and Analytics), SMU · BSc Computer Science (AI, data science, databases, full-stack, mobile, C/C++)
 - ⚡ **Fun fact:** I see coding as both **art 🎨** and **science 🔬**
 
 ---
