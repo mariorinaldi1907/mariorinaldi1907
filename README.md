@@ -1,87 +1,48 @@
-<!-- Banner -->
-![Banner](https://capsule-render.vercel.app/api?type=waving&color=0:ff7e5f,100:ffb347&height=200&section=header&text=Mario%20Rinaldi&fontSize=45&fontColor=fff&animation=fadeIn)
+# Hi, I'm Mario Rinaldi 👋
 
-# 👋 Welcome to My GitHub!
+Computer science student at SMU (Singapore Management University), building at the intersection of **finance and software**: market data and forecasting, payments and personal-finance tools, and the data pipelines behind them.
 
-I’m **Mario Rinaldi** a passionate computer science student who loves blending creativity with technology.  
-I thrive on building projects that combine **AI, Data Analytics and Full-Stack Development** and I’m always exploring new ways to learn, share and innovate. Currently really passionate about Data Analytics, (AI & Machine Learning) and web applications !!!
-
----
-
-## 🚀 About Me
-- 🔭 Currently working on **AI simulations & web/mobile applications**  
-- 🌱 Learning **deep learning, system design and open-source collaboration**  
-- 🎯 Career goal: To create impactful software that solves real-world problems  
-- ⚡ Fun fact: I see coding as both **art 🎨** and **science 🔬**
+- 💹 **Focus:** fintech, quantitative research tooling, data analytics and machine learning
+- 🏦 **Recently:** a cross-border SME payment orchestration prototype for the SMU Digital Banking and Trends course
+- 📈 **Building:** an ETF forecasting and research dashboard that reports its failed experiments as honestly as its wins
+- 🎓 **Background:** BSc Computer Science (AI, data science, databases, full-stack, mobile, C/C++)
 
 ---
 
-## 🛠️ Tech Stack  
+## 💹 Fintech projects
 
-**Languages & Frameworks**  
-![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white) 
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white) 
-![Java](https://img.shields.io/badge/Java-007396?style=flat&logo=java&logoColor=white) 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black) 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white) 
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)  
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [**Financial Advisor Bot**](https://github.com/mariorinaldi1907/Financial-Advisor-Bot) | Predicts whether 7 ETFs (SPY, QQQ, IWM, VEU, AGG, TLT, GLD) close higher after 10 trading sessions. Compares models against naive baselines and shows Chronos forecast bands in a Streamlit dashboard. | Python, scikit-learn, Hugging Face, Streamlit |
+| [**NAVREN Treasury**](https://github.com/mariorinaldi1907/navren-treasury) | Simulated cross-border payment orchestration for Singapore SMEs: compare routes, approve a payment, track it and reconcile it. | React 19, TypeScript, Vite |
+| [**Finance Tracker**](https://github.com/mariorinaldi1907/Finance-Tracker) | Dashboard that turns bank-statement income and spending into charts. | Next.js, JavaScript |
 
-**Data Science & AI**  
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white) 
-![NumPy](https://img.shields.io/badge/Numpy-013243?style=flat&logo=numpy&logoColor=white) 
-![Matplotlib](https://img.shields.io/badge/Matplotlib-004080?style=flat&logo=matplotlib&logoColor=white) 
-![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat&logo=scikitlearn&logoColor=white) 
-![BERT](https://img.shields.io/badge/BERT-NLP-green?style=flat)  
+## 🧠 Data, AI and software
 
-**Databases & Tools**  
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white) 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat&logo=postgresql&logoColor=white) 
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) 
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat&logo=tableau&logoColor=white) 
-![Excel](https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoft-excel&logoColor=white)  
-
-**Other Tools & Practices**  
-![Agile](https://img.shields.io/badge/Agile-0052CC?style=flat&logo=jira&logoColor=white) 
-![Scrum](https://img.shields.io/badge/Scrum-6DB33F?style=flat&logo=scrumalliance&logoColor=white) 
-![Trello](https://img.shields.io/badge/Trello-0052CC?style=flat&logo=trello&logoColor=white) 
-![Slack](https://img.shields.io/badge/Slack-4A154B?style=flat&logo=slack&logoColor=white)  
+| Project | What it does | Stack |
+|---------|--------------|-------|
+| [**F1 Pit-Stop Analysis**](https://github.com/mariorinaldi1907/f1-data-web-app) | Web app that queries 75 years of Formula 1 data to measure how pit-stop strategy affects results. | Node.js, Express, MySQL |
+| [**Mental-Health Text Classification**](https://github.com/mariorinaldi1907/nlp-depression-detection) | Classifies 52k statements into 7 classes. TF-IDF + Logistic Regression reaches 0.77 accuracy, compared with fine-tuned BERT. | Python, scikit-learn, PyTorch, Transformers |
+| [**Evolving Creatures**](https://github.com/mariorinaldi1907/evolving-creatures-ga) | Genetic algorithm that evolves 3D creatures to climb terrain in a physics engine. | Python, PyBullet, NumPy |
+| [**World Happiness Analysis**](https://github.com/mariorinaldi1907/DataScience-World-Happiness-Analysis) | Regression on 2015–2021 World Happiness Report data to predict happiness scores. | Python, pandas, scikit-learn |
+| [**OtoDecks DJ App**](https://github.com/mariorinaldi1907/otodecks-dj-app) | Two-deck desktop DJ app with playlist, speed and looping. | C++, JUCE |
+| [**Weather Data Analysis**](https://github.com/mariorinaldi1907/weather-data-analysis) | Command-line tool that turns 40 years of European weather data into text candlestick charts and predictions. | C++ |
 
 ---
 
-## 🌟 Featured Projects
+## 🛠️ Tech stack
 
-🚀 [**AI Mountain Simulation**](https://github.com/mariorinaldi1907/AI-mountain-simulation)  
-*Genetic Algorithms + PyBullet Physics which involves evolving creatures to climb terrains.*  
+**Languages:** Python · TypeScript · JavaScript · C · C++ · Java · SQL
 
-📊 [**F1 Pit Stop Strategy Analysis**](https://github.com/mariorinaldi1907/F1-pitstop-analysis)  
-*Node.js + MySQL dashboard analyzing the impact of pit stops on race results.*  
+**Data and ML:** pandas · NumPy · scikit-learn · PyTorch · Hugging Face Transformers · Matplotlib · Seaborn · Streamlit · Jupyter
 
-📱 [**Catholic Mental Health Journal App**](https://github.com/mariorinaldi1907/CatholicApp)  
-*React Native + Expo app combining spirituality, journaling, and mental health check-ins.*  
+**Web and mobile:** React · React Native / Expo · Node.js · Express · Next.js · Flask · Vite
 
----
-
-## 📊 GitHub Performance
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=mariorinaldi1907&theme=tokyonight" alt="Streak Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=mariorinaldi1907&show_icons=true&theme=tokyonight&count_private=true&hide_border=true" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariorinaldi1907&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
-</p>
+**Databases and tools:** MySQL · PostgreSQL · SQLite · Git · Tableau · Excel · Agile / Scrum
 
 ---
 
-## 🌐 Connect with Me
+## 🌐 Connect
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](www.linkedin.com/in/nmariorinaldi)  
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://your-portfolio-link.com)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mariorinaldi2310@gmail.com)  
-
----
-
-<!-- Footer -->
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:ffb347,100:ff7e5f&height=120&section=footer)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nmariorinaldi)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:mariorinaldi2310@gmail.com)
