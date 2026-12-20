@@ -29,6 +29,16 @@ I'm a **Master of IT in Business** student at the **SMU School of Computing and 
 
 ---
 
+## 💼 Experience
+
+| | Role | When |
+|---|------|------|
+| 🏦 **Bank of America** | Incoming **Business Analyst Intern**, Payments | Upcoming |
+| 💻 **NCS** | **University Intern**, selected for the High-Potential (HiPo) Intern mentoring programme | Jan 2026 – Jun 2026 |
+| 🚗 **Land Transport Authority (LTA)** | **Intern**, Autonomous Vehicle Programme Office, Technology and Industry Development Group | Sep 2025 – Jan 2026 |
+
+---
+
 ## 💹 Fintech projects
 
 | Project | What it does | Stack |
