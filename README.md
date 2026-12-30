@@ -104,8 +104,8 @@ I'm a **Master of IT in Business** student at the **SMU School of Computing and 
 ## 📊 GitHub stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=mariorinaldi1907&show_icons=true&count_private=true&rank_icon=github&title_color=ff7e5f&icon_color=ffb347&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=10" alt="GitHub stats"/>
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mariorinaldi1907&layout=compact&langs_count=8&hide=jupyter%20notebook,html,css&title_color=ff7e5f&icon_color=ffb347&text_color=c9d1d9&bg_color=0d1117&hide_border=true&border_radius=10" alt="Top languages"/>
+  <img height="170" src="assets/stats.svg" alt="GitHub stats"/>
+  <img height="170" src="assets/languages.svg" alt="Top languages"/>
 </p>
 
 <p align="center">
